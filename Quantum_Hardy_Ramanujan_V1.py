@@ -67,9 +67,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_2994.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_plus_1750.csv"),
+    Path("/data/loto7_4744_k103.csv"),
+    Path("/data/loto7_4744_k103_loto_2994.csv"),
+    Path("/data/loto7_4744_k103_loto_plus_1750.csv"),
 )
 
 
@@ -3125,17 +3125,17 @@ Qiskit 3 Qubits | Coherent Representation Interference
 loto7_4744_k103.csv
 VALIDACIJA | NLL 16.54617889
 TEST       | NLL 16.54870802
-NEXT       | 03 05 09 10 24 27 36
+NEXT       | 03 x 09 y 24 z 36
 
 loto7_4744_k103_loto_2994.csv
 VALIDACIJA | NLL 16.54703781
 TEST       | NLL 16.54751720
-NEXT       | 04 12 25 27 29 30 32
+NEXT       | 04 x 25 y 29 z 32
 
 loto7_4744_k103_loto_plus_1750.csv
 VALIDACIJA | NLL 16.54743636
 TEST       | NLL 16.54682951
-NEXT       | 07 09 15 16 17 34 36
+NEXT       | 07 x 15 y 17 z 36
 
 ==================================================================
 """
